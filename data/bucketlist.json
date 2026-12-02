@@ -358,5 +358,35 @@
     "time": "20:30~",
     "fee": "없음 (각자 N빵)",
     "href": "https://buly.kr/APxguzU"
+  },
+  {
+    "slug": "bl37",
+    "order": 1,
+    "date": "2026-12-12",
+    "title": "쎈린느 댄스 클래스",
+    "img": "/img/bucketlist/bl37.jpg",
+    "time": "오전 10시",
+    "fee": "30,000원",
+    "href": "https://buly.kr/DPX9ERB"
+  },
+  {
+    "slug": "bl38",
+    "order": 2,
+    "date": "2026-12-16",
+    "title": "힙합 원데이클래스 (입문)",
+    "img": "/img/bucketlist/bl38.jpg",
+    "time": "20:00~",
+    "fee": "10,000원",
+    "href": "https://buly.kr/28weSGV"
+  },
+  {
+    "slug": "bl39",
+    "order": 3,
+    "date": "2026-12-23",
+    "title": "힙합 원데이클래스 (초급)",
+    "img": "/img/bucketlist/bl39.jpg",
+    "time": "20:00~",
+    "fee": "10,000원",
+    "href": "https://buly.kr/1cCNVpj"
   }
 ]
