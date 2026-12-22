@@ -388,5 +388,45 @@
     "time": "20:00~",
     "fee": "10,000원",
     "href": "https://buly.kr/1cCNVpj"
+  },
+  {
+    "slug": "bl40",
+    "order": 1,
+    "date": "2027-01-15",
+    "title": "크라임씬 함께 하기",
+    "img": "/img/bucketlist/bl40.jpg",
+    "time": "20:10~",
+    "fee": "30,000원 (현장결제)",
+    "href": "https://buly.kr/8IzI9oQ"
+  },
+  {
+    "slug": "bl41",
+    "order": 2,
+    "date": "2027-01-16",
+    "title": "수어(수화) 배우기",
+    "img": "/img/bucketlist/bl41.jpg",
+    "time": "17:30~19:00",
+    "fee": "5,000원",
+    "href": "https://buly.kr/FAgqPcd"
+  },
+  {
+    "slug": "bl42",
+    "order": 3,
+    "date": "2027-01-23",
+    "title": "버킷피플 티타임",
+    "img": "/img/bucketlist/bl42.jpg",
+    "time": "18:00~20:30",
+    "fee": "카페 이용료 별도",
+    "href": "https://buly.kr/90eK57a"
+  },
+  {
+    "slug": "bl43",
+    "order": 4,
+    "date": "2027-01-30",
+    "title": "AI 자동화 스터디",
+    "img": "/img/bucketlist/bl43.jpg",
+    "time": "오전 10시~12시",
+    "fee": "무료",
+    "href": "https://buly.kr/GP69HPa"
   }
 ]
