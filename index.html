@@ -219,7 +219,7 @@ fetch('/profiles/index.json').then(function(r){return r.json();}).then(function(
 
 // 다가오는 버킷리스트 — 앞으로 열리는(오늘 이후) 모임만, 가까운 순 최대 6개. 지난 모임은 전체 페이지에만 노출
 fetch('/data/bucketlist.json').then(function(r){return r.json();}).then(function(all){
-  var today=new Date().toISOString().slice(0,10);
+  var today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Seoul'}); // KST 기준 오늘(UTC 시차로 지난 모임이 새벽에 남는 문제 방지)
   var list=all.filter(function(x){return (x.date||'')>=today;})
     .sort(function(a,b){return String(a.date).localeCompare(b.date)||((a.order||999)-(b.order||999));})
     .slice(0,6);

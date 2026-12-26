@@ -68,7 +68,7 @@
 function esc(s){ return (s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
 fetch('/data/bucketlist.json').then(function(r){return r.json();}).then(function(all){
   // 곧 열리는(미래) 순 먼저, 그다음 지난 것 최신순 (같은 날짜는 order로)
-  var today=new Date().toISOString().slice(0,10);
+  var today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Seoul'}); // KST 기준 오늘
   var list=all.slice().sort(function(a,b){
     var af=(a.date||'')>=today, bf=(b.date||'')>=today;
     if(af!==bf) return af?-1:1;
